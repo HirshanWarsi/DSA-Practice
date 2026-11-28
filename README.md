@@ -52,3 +52,4 @@
 | 50 | [Find the Town Judge](./LeetCode/Easy/Find%20the%20Town%20Judge) | [LeetCode](https://leetcode.com/problems/find-the-town-judge/) | Easy | 25 Nov 2026 | 11:53 pm |
 | 51 | [Minimum Operations to Make Mountain Array I](./LeetCode/Medium/Minimum%20Operations%20to%20Make%20Mountain%20Array%20I) | [LeetCode](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | Medium | 26 Nov 2026 | 02:12 pm |
 | 52 | [Available Captures for Rook](./LeetCode/Easy/Available%20Captures%20for%20Rook) | [LeetCode](https://leetcode.com/problems/available-captures-for-rook/) | Easy | 27 Nov 2026 | 11:05 pm |
+| 53 | [Maximize Sum Of Array After K Negations](./LeetCode/Easy/Maximize%20Sum%20Of%20Array%20After%20K%20Negations) | [LeetCode](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | Easy | 28 Nov 2026 | 11:36 pm |
