@@ -1,14 +1,14 @@
 {
-  "totalSolved": 55,
+  "totalSolved": 56,
   "currentStreak": 32,
   "maxStreak": 32,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 46,
     "medium": 9,
     "hard": 0,
-    "basic": 0
+    "basic": 1
   },
   "syncedProblems": {
     "LeetCode_Can_Place_Flowers": true,
@@ -65,7 +65,8 @@
     "LeetCode_Available_Captures_for_Rook": true,
     "LeetCode_Maximize_Sum_Of_Array_After_K_Negations": true,
     "GeeksForGeeks_Frequency_of_Elements": true,
-    "GeeksForGeeks_Two_Sum_-_Pair_with_Given_Sum": true
+    "GeeksForGeeks_Two_Sum_-_Pair_with_Given_Sum": true,
+    "GeeksForGeeks_Array_Subset": true
   },
   "activityHistory": {
     "2026-10-29": 2,
@@ -99,10 +100,11 @@
     "2026-11-26": 1,
     "2026-11-27": 1,
     "2026-11-28": 1,
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "todayProblems": [
     "Frequency of Elements",
-    "Two Sum - Pair with Given Sum"
+    "Two Sum - Pair with Given Sum",
+    "Array Subset"
   ]
 }

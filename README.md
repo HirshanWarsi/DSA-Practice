@@ -55,3 +55,4 @@
 | 53 | [Maximize Sum Of Array After K Negations](./LeetCode/Easy/Maximize%20Sum%20Of%20Array%20After%20K%20Negations) | [LeetCode](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | Easy | 28 Nov 2026 | 11:36 pm |
 | 54 | [Frequency of Elements](./GeeksForGeeks/Easy/Frequency%20of%20Elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/frequency-of-elements--111353/1) | Easy | 29 Nov 2026 | 03:52 pm |
 | 55 | [Two Sum - Pair with Given Sum](./GeeksForGeeks/Easy/Two%20Sum%20-%20Pair%20with%20Given%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/key-pair5616/1) | Easy | 29 Nov 2026 | 04:37 pm |
+| 56 | [Array Subset](./GeeksForGeeks/Basic/Array%20Subset) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-subset-of-another-array2317/1) | Basic | 29 Nov 2026 | 05:09 pm |
