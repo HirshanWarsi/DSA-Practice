@@ -53,3 +53,4 @@
 | 51 | [Minimum Operations to Make Mountain Array I](./LeetCode/Medium/Minimum%20Operations%20to%20Make%20Mountain%20Array%20I) | [LeetCode](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | Medium | 26 Nov 2026 | 02:12 pm |
 | 52 | [Available Captures for Rook](./LeetCode/Easy/Available%20Captures%20for%20Rook) | [LeetCode](https://leetcode.com/problems/available-captures-for-rook/) | Easy | 27 Nov 2026 | 11:05 pm |
 | 53 | [Maximize Sum Of Array After K Negations](./LeetCode/Easy/Maximize%20Sum%20Of%20Array%20After%20K%20Negations) | [LeetCode](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | Easy | 28 Nov 2026 | 11:36 pm |
+| 54 | [Frequency of Elements](./GeeksForGeeks/Easy/Frequency%20of%20Elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/frequency-of-elements--111353/1) | Easy | 29 Nov 2026 | 03:52 pm |
