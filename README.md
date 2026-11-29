@@ -56,3 +56,4 @@
 | 54 | [Frequency of Elements](./GeeksForGeeks/Easy/Frequency%20of%20Elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/frequency-of-elements--111353/1) | Easy | 29 Nov 2026 | 03:52 pm |
 | 55 | [Two Sum - Pair with Given Sum](./GeeksForGeeks/Easy/Two%20Sum%20-%20Pair%20with%20Given%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/key-pair5616/1) | Easy | 29 Nov 2026 | 04:37 pm |
 | 56 | [Array Subset](./GeeksForGeeks/Basic/Array%20Subset) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-subset-of-another-array2317/1) | Basic | 29 Nov 2026 | 05:09 pm |
+| 57 | [Partition Array Into Three Parts With Equal Sum](./LeetCode/Easy/Partition%20Array%20Into%20Three%20Parts%20With%20Equal%20Sum) | [LeetCode](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | Easy | 29 Nov 2026 | 11:45 pm |
