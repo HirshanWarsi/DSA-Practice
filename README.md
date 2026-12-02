@@ -59,3 +59,4 @@
 | 57 | [Partition Array Into Three Parts With Equal Sum](./LeetCode/Easy/Partition%20Array%20Into%20Three%20Parts%20With%20Equal%20Sum) | [LeetCode](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | Easy | 29 Nov 2026 | 11:45 pm |
 | 58 | [Binary Prefix Divisible By 5](./LeetCode/Easy/Binary%20Prefix%20Divisible%20By%205) | [LeetCode](https://leetcode.com/problems/binary-prefix-divisible-by-5/) | Easy | 30 Nov 2026 | 11:30 pm |
 | 59 | [Max Number of K-Sum Pairs](./LeetCode/Medium/Max%20Number%20of%20K-Sum%20Pairs) | [LeetCode](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | 01 Dec 2026 | 03:56 pm |
+| 60 | [Maximum Value of an Ordered Triplet I](./LeetCode/Easy/Maximum%20Value%20of%20an%20Ordered%20Triplet%20I) | [LeetCode](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i/) | Easy | 02 Dec 2026 | 10:00 am |
