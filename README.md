@@ -62,3 +62,4 @@
 | 60 | [Maximum Value of an Ordered Triplet I](./LeetCode/Easy/Maximum%20Value%20of%20an%20Ordered%20Triplet%20I) | [LeetCode](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i/) | Easy | 02 Dec 2026 | 10:00 am |
 | 61 | [Maximum Value of an Ordered Triplet II](./LeetCode/Medium/Maximum%20Value%20of%20an%20Ordered%20Triplet%20II) | [LeetCode](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii/) | Medium | 02 Dec 2026 | 12:03 pm |
 | 62 | [Matrix Cells in Distance Order](./LeetCode/Easy/Matrix%20Cells%20in%20Distance%20Order) | [LeetCode](https://leetcode.com/problems/matrix-cells-in-distance-order/) | Easy | 04 Dec 2026 | 12:02 am |
+| 63 | [Any Duplicate Within K Distance](./GeeksForGeeks/Easy/Any%20Duplicate%20Within%20K%20Distance) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/kth-distance3757/1) | Easy | 05 Dec 2026 | 04:45 pm |
