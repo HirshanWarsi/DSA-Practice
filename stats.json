@@ -1,12 +1,12 @@
 {
-  "totalSolved": 65,
-  "currentStreak": 2,
+  "totalSolved": 66,
+  "currentStreak": 1,
   "maxStreak": 35,
-  "lastSyncDate": "2026-12-05",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-07",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 51,
-    "medium": 13,
+    "medium": 14,
     "hard": 0,
     "basic": 1
   },
@@ -75,7 +75,8 @@
     "LeetCode_Matrix_Cells_in_Distance_Order": true,
     "GeeksForGeeks_Any_Duplicate_Within_K_Distance": true,
     "GeeksForGeeks_Count_Pairs_with_Sum": true,
-    "LeetCode_Continuous_Subarray_Sum": true
+    "LeetCode_Continuous_Subarray_Sum": true,
+    "LeetCode_Subarray_Sums_Divisible_by_K": true
   },
   "activityHistory": {
     "2026-10-29": 2,
@@ -114,11 +115,10 @@
     "2026-12-01": 1,
     "2026-12-02": 2,
     "2026-12-04": 1,
-    "2026-12-05": 3
+    "2026-12-05": 3,
+    "2026-12-07": 1
   },
   "todayProblems": [
-    "Any Duplicate Within K Distance",
-    "Count Pairs with Sum",
-    "Continuous Subarray Sum"
+    "Subarray Sums Divisible by K"
   ]
 }
