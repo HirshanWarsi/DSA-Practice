@@ -68,3 +68,4 @@
 | 66 | [Subarray Sums Divisible by K](./LeetCode/Medium/Subarray%20Sums%20Divisible%20by%20K) | [LeetCode](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | 07 Dec 2026 | 09:36 pm |
 | 67 | [Valid Boomerang](./LeetCode/Easy/Valid%20Boomerang) | [LeetCode](https://leetcode.com/problems/valid-boomerang/) | Easy | 08 Dec 2026 | 11:56 pm |
 | 68 | [Number of Pairs of Strings With Concatenation Equal to Target](./LeetCode/Medium/Number%20of%20Pairs%20of%20Strings%20With%20Concatenation%20Equal%20to%20Target) | [LeetCode](https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium | 09 Dec 2026 | 11:45 pm |
+| 69 | [Triplet Sum in Array](./GeeksForGeeks/Medium/Triplet%20Sum%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/triplet-sum-in-array-1587115621/1) | Medium | 10 Dec 2026 | 10:46 am |

@@ -1,12 +1,12 @@
 {
-  "totalSolved": 68,
-  "currentStreak": 3,
+  "totalSolved": 69,
+  "currentStreak": 4,
   "maxStreak": 35,
-  "lastSyncDate": "2026-12-09",
+  "lastSyncDate": "2026-12-10",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 52,
-    "medium": 15,
+    "medium": 16,
     "hard": 0,
     "basic": 1
   },
@@ -78,7 +78,8 @@
     "LeetCode_Continuous_Subarray_Sum": true,
     "LeetCode_Subarray_Sums_Divisible_by_K": true,
     "LeetCode_Valid_Boomerang": true,
-    "LeetCode_Number_of_Pairs_of_Strings_With_Concatenation_Equal_to_Target": true
+    "LeetCode_Number_of_Pairs_of_Strings_With_Concatenation_Equal_to_Target": true,
+    "GeeksForGeeks_Triplet_Sum_in_Array": true
   },
   "activityHistory": {
     "2026-10-29": 2,
@@ -120,9 +121,10 @@
     "2026-12-05": 3,
     "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-10": 1
   },
   "todayProblems": [
-    "Number of Pairs of Strings With Concatenation Equal to Target"
+    "Triplet Sum in Array"
   ]
 }
