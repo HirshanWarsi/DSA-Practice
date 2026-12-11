@@ -69,5 +69,6 @@
 | 67 | [Valid Boomerang](./LeetCode/Easy/Valid%20Boomerang) | [LeetCode](https://leetcode.com/problems/valid-boomerang/) | Easy | 08 Dec 2026 | 11:56 pm |
 | 68 | [Number of Pairs of Strings With Concatenation Equal to Target](./LeetCode/Medium/Number%20of%20Pairs%20of%20Strings%20With%20Concatenation%20Equal%20to%20Target) | [LeetCode](https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium | 09 Dec 2026 | 11:45 pm |
 | 69 | [Triplet Sum in Array](./GeeksForGeeks/Medium/Triplet%20Sum%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/triplet-sum-in-array-1587115621/1) | Medium | 10 Dec 2026 | 10:46 am |
-| 70 | [4 Sum â Count Quadruplets with Sum](./GeeksForGeeks/Medium/4%20Sum%20%E2%80%93%20Count%20Quadruplets%20with%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-quadruplets-with-given-sum/1) | Medium | 10 Dec 2026 | 12:32 pm |
+| 70 | [4 Sum Ã¢ÂÂ Count Quadruplets with Sum](./GeeksForGeeks/Medium/4%20Sum%20%E2%80%93%20Count%20Quadruplets%20with%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-quadruplets-with-given-sum/1) | Medium | 10 Dec 2026 | 12:32 pm |
 | 71 | [Two Sum II - Input Array Is Sorted](./LeetCode/Medium/Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) | [LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | 10 Dec 2026 | 11:32 pm |
+| 72 | [3Sum](./LeetCode/Medium/3Sum) | [LeetCode](https://leetcode.com/problems/3sum/) | Medium | 11 Dec 2026 | 06:23 pm |
