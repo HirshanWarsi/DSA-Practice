@@ -1,12 +1,12 @@
 {
-  "totalSolved": 75,
-  "currentStreak": 7,
+  "totalSolved": 76,
+  "currentStreak": 8,
   "maxStreak": 35,
-  "lastSyncDate": "2026-12-13",
+  "lastSyncDate": "2026-12-14",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 53,
-    "medium": 21,
+    "medium": 22,
     "hard": 0,
     "basic": 1
   },
@@ -80,12 +80,13 @@
     "LeetCode_Valid_Boomerang": true,
     "LeetCode_Number_of_Pairs_of_Strings_With_Concatenation_Equal_to_Target": true,
     "GeeksForGeeks_Triplet_Sum_in_Array": true,
-    "GeeksForGeeks_4_Sum_ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ_Count_Quadruplets_with_Sum": true,
+    "GeeksForGeeks_4_Sum_ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ_Count_Quadruplets_with_Sum": true,
     "LeetCode_Two_Sum_II_-_Input_Array_Is_Sorted": true,
     "LeetCode_3Sum": true,
     "LeetCode_3Sum_Closest": true,
     "LeetCode_4Sum": true,
-    "LeetCode_Height_Checker": true
+    "LeetCode_Height_Checker": true,
+    "LeetCode_Range_Sum_Query_2D_-_Immutable": true
   },
   "activityHistory": {
     "2026-10-29": 2,
@@ -131,9 +132,10 @@
     "2026-12-10": 3,
     "2026-12-11": 2,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   },
   "todayProblems": [
-    "Height Checker"
+    "Range Sum Query 2D - Immutable"
   ]
 }
