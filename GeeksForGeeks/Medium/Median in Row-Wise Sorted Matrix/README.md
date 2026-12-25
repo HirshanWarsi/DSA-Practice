@@ -8,7 +8,7 @@
 [View Problem](https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1)
 
 ## Solved On
-25 Dec 2026 at 11:45 pm
+25 Dec 2026 at 11:55 pm
 
 <h2><a href="https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1">Median in Row-Wise Sorted Matrix</a></h2><h3>Difficulty Level: Medium</h3><hr><p><span style="font-size: 14pt;">Given a row-wise sorted matrix&nbsp;</span><strong style="font-size: 18.6667px;">mat[][]</strong><span style="font-size: 14pt;">, where the number of rows and columns is always </span><span style="font-size: 14pt;">odd</span><span style="font-size: 14pt;">.&nbsp;Return the median of the matrix.</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input</strong>: mat[][] = [[1, 3, 5], [2, 6, 9], [3, 6, 9]]
 <strong>Output:</strong>&nbsp;5
