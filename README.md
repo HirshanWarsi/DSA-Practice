@@ -3,3 +3,4 @@
 | 1 | [Distance Between Bus Stops](./LeetCode/Easy/Distance%20Between%20Bus%20Stops) | [LeetCode](https://leetcode.com/problems/distance-between-bus-stops/) | Easy | 25 Dec 2026 | 11:54 pm |
 | 2 | [Median in Row-Wise Sorted Matrix](./GeeksForGeeks/Medium/Median%20in%20Row-Wise%20Sorted%20Matrix) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1) | Medium | 25 Dec 2026 | 11:55 pm |
 | 3 | [Minimum Absolute Difference](./LeetCode/Easy/Minimum%20Absolute%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-absolute-difference/) | Easy | 26 Dec 2026 | 11:53 pm |
+| 4 | [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/) | Easy | 27 Dec 2026 | 06:42 pm |
