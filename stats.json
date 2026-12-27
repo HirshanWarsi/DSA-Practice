@@ -1,12 +1,12 @@
 {
-  "totalSolved": 4,
+  "totalSolved": 5,
   "currentStreak": 3,
   "maxStreak": 3,
   "lastSyncDate": "2026-12-27",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 3,
-    "medium": 1,
+    "medium": 2,
     "hard": 0,
     "basic": 0
   },
@@ -14,14 +14,16 @@
     "LeetCode_Distance_Between_Bus_Stops": true,
     "GeeksForGeeks_Median_in_Row-Wise_Sorted_Matrix": true,
     "LeetCode_Minimum_Absolute_Difference": true,
-    "LeetCode_Search_Insert_Position": true
+    "LeetCode_Search_Insert_Position": true,
+    "LeetCode_Search_a_2D_Matrix": true
   },
   "activityHistory": {
     "2026-12-25": 2,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "todayProblems": [
-    "Search Insert Position"
+    "Search Insert Position",
+    "Search a 2D Matrix"
   ]
 }
