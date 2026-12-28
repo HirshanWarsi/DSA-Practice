@@ -5,3 +5,4 @@
 | 3 | [Minimum Absolute Difference](./LeetCode/Easy/Minimum%20Absolute%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-absolute-difference/) | Easy | 26 Dec 2026 | 11:53 pm |
 | 4 | [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/) | Easy | 27 Dec 2026 | 06:42 pm |
 | 5 | [Search a 2D Matrix](./LeetCode/Medium/Search%20a%202D%20Matrix) | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | 27 Dec 2026 | 08:29 pm |
+| 6 | [Unique Number of Occurrences](./LeetCode/Easy/Unique%20Number%20of%20Occurrences) | [LeetCode](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | 28 Dec 2026 | 11:23 am |
