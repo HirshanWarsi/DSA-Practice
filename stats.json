@@ -1,12 +1,12 @@
 {
-  "totalSolved": 6,
+  "totalSolved": 7,
   "currentStreak": 4,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 4,
-    "medium": 2,
+    "medium": 3,
     "hard": 0,
     "basic": 0
   },
@@ -16,15 +16,17 @@
     "LeetCode_Minimum_Absolute_Difference": true,
     "LeetCode_Search_Insert_Position": true,
     "LeetCode_Search_a_2D_Matrix": true,
-    "LeetCode_Unique_Number_of_Occurrences": true
+    "LeetCode_Unique_Number_of_Occurrences": true,
+    "GeeksForGeeks_Count_Smaller_in_Other_Array": true
   },
   "activityHistory": {
     "2026-12-25": 2,
     "2026-12-26": 1,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "todayProblems": [
-    "Unique Number of Occurrences"
+    "Unique Number of Occurrences",
+    "Count Smaller in Other Array"
   ]
 }
