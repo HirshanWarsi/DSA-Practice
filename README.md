@@ -9,3 +9,4 @@
 | 7 | [Count Smaller in Other Array](./GeeksForGeeks/Medium/Count%20Smaller%20in%20Other%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/counting-elements-in-two-arrays/1?sortBy=submissions&category%5B%5D=Binary%2520Search&page=1) | Medium | 28 Dec 2026 | 01:08 pm |
 | 8 | [House Robber IV](./LeetCode/Medium/House%20Robber%20IV) | [LeetCode](https://leetcode.com/problems/house-robber-iv/) | Medium | 28 Dec 2026 | 04:59 pm |
 | 9 | [Minimum Cost to Move Chips to The Same Position](./LeetCode/Easy/Minimum%20Cost%20to%20Move%20Chips%20to%20The%20Same%20Position) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) | Easy | 28 Dec 2026 | 11:20 pm |
+| 10 | [Check If It Is a Straight Line](./LeetCode/Easy/Check%20If%20It%20Is%20a%20Straight%20Line) | [LeetCode](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | 29 Dec 2026 | 11:26 pm |
