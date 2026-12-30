@@ -12,3 +12,4 @@
 | 10 | [Check If It Is a Straight Line](./LeetCode/Easy/Check%20If%20It%20Is%20a%20Straight%20Line) | [LeetCode](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | 29 Dec 2026 | 11:26 pm |
 | 11 | [Aggressive Cows](./GeeksForGeeks/Medium/Aggressive%20Cows) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/aggressive-cows/1) | Medium | 30 Dec 2026 | 10:18 am |
 | 12 | [Allocate Minimum Pages](./GeeksForGeeks/Medium/Allocate%20Minimum%20Pages) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1) | Medium | 30 Dec 2026 | 01:03 pm |
+| 13 | [Minimize the Maximum Difference of Pairs](./LeetCode/Medium/Minimize%20the%20Maximum%20Difference%20of%20Pairs) | [LeetCode](https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs/) | Medium | 30 Dec 2026 | 05:45 pm |

@@ -1,12 +1,12 @@
 {
-  "totalSolved": 12,
+  "totalSolved": 13,
   "currentStreak": 6,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-30",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 6,
-    "medium": 6,
+    "medium": 7,
     "hard": 0,
     "basic": 0
   },
@@ -22,7 +22,8 @@
     "LeetCode_Minimum_Cost_to_Move_Chips_to_The_Same_Position": true,
     "LeetCode_Check_If_It_Is_a_Straight_Line": true,
     "GeeksForGeeks_Aggressive_Cows": true,
-    "GeeksForGeeks_Allocate_Minimum_Pages": true
+    "GeeksForGeeks_Allocate_Minimum_Pages": true,
+    "LeetCode_Minimize_the_Maximum_Difference_of_Pairs": true
   },
   "activityHistory": {
     "2026-12-25": 2,
@@ -30,10 +31,11 @@
     "2026-12-27": 2,
     "2026-12-28": 4,
     "2026-12-29": 1,
-    "2026-12-30": 2
+    "2026-12-30": 3
   },
   "todayProblems": [
     "Aggressive Cows",
-    "Allocate Minimum Pages"
+    "Allocate Minimum Pages",
+    "Minimize the Maximum Difference of Pairs"
   ]
 }
