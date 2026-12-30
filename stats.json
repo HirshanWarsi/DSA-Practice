@@ -1,11 +1,11 @@
 {
-  "totalSolved": 15,
+  "totalSolved": 16,
   "currentStreak": 6,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-30",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 7,
+    "easy": 8,
     "medium": 8,
     "hard": 0,
     "basic": 0
@@ -25,7 +25,8 @@
     "GeeksForGeeks_Allocate_Minimum_Pages": true,
     "LeetCode_Minimize_the_Maximum_Difference_of_Pairs": true,
     "LeetCode_Cells_with_Odd_Values_in_a_Matrix": true,
-    "LeetCode_Combination_Sum": true
+    "LeetCode_Combination_Sum": true,
+    "LeetCode_Shift_2D_Grid": true
   },
   "activityHistory": {
     "2026-12-25": 2,
@@ -33,13 +34,14 @@
     "2026-12-27": 2,
     "2026-12-28": 4,
     "2026-12-29": 1,
-    "2026-12-30": 5
+    "2026-12-30": 6
   },
   "todayProblems": [
     "Aggressive Cows",
     "Allocate Minimum Pages",
     "Minimize the Maximum Difference of Pairs",
     "Cells with Odd Values in a Matrix",
-    "Combination Sum"
+    "Combination Sum",
+    "Shift 2D Grid"
   ]
 }
