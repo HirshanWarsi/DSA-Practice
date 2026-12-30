@@ -1,12 +1,12 @@
 {
-  "totalSolved": 14,
+  "totalSolved": 15,
   "currentStreak": 6,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-30",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 7,
-    "medium": 7,
+    "medium": 8,
     "hard": 0,
     "basic": 0
   },
@@ -24,7 +24,8 @@
     "GeeksForGeeks_Aggressive_Cows": true,
     "GeeksForGeeks_Allocate_Minimum_Pages": true,
     "LeetCode_Minimize_the_Maximum_Difference_of_Pairs": true,
-    "LeetCode_Cells_with_Odd_Values_in_a_Matrix": true
+    "LeetCode_Cells_with_Odd_Values_in_a_Matrix": true,
+    "LeetCode_Combination_Sum": true
   },
   "activityHistory": {
     "2026-12-25": 2,
@@ -32,12 +33,13 @@
     "2026-12-27": 2,
     "2026-12-28": 4,
     "2026-12-29": 1,
-    "2026-12-30": 4
+    "2026-12-30": 5
   },
   "todayProblems": [
     "Aggressive Cows",
     "Allocate Minimum Pages",
     "Minimize the Maximum Difference of Pairs",
-    "Cells with Odd Values in a Matrix"
+    "Cells with Odd Values in a Matrix",
+    "Combination Sum"
   ]
 }
