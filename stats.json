@@ -1,11 +1,11 @@
 {
-  "totalSolved": 17,
+  "totalSolved": 18,
   "currentStreak": 7,
   "maxStreak": 7,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 9,
+    "easy": 10,
     "medium": 8,
     "hard": 0,
     "basic": 0
@@ -27,7 +27,8 @@
     "LeetCode_Cells_with_Odd_Values_in_a_Matrix": true,
     "LeetCode_Combination_Sum": true,
     "LeetCode_Shift_2D_Grid": true,
-    "LeetCode_Minimum_Time_Visiting_All_Points": true
+    "LeetCode_Minimum_Time_Visiting_All_Points": true,
+    "LeetCode_Find_Winner_on_a_Tic_Tac_Toe_Game": true
   },
   "activityHistory": {
     "2026-12-25": 2,
@@ -36,9 +37,10 @@
     "2026-12-28": 4,
     "2026-12-29": 1,
     "2026-12-30": 6,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "todayProblems": [
-    "Minimum Time Visiting All Points"
+    "Minimum Time Visiting All Points",
+    "Find Winner on a Tic Tac Toe Game"
   ]
 }
