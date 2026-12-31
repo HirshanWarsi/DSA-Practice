@@ -16,3 +16,4 @@
 | 14 | [Cells with Odd Values in a Matrix](./LeetCode/Easy/Cells%20with%20Odd%20Values%20in%20a%20Matrix) | [LeetCode](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/) | Easy | 30 Dec 2026 | 07:54 pm |
 | 15 | [Combination Sum](./LeetCode/Medium/Combination%20Sum) | [LeetCode](https://leetcode.com/problems/combination-sum/) | Medium | 30 Dec 2026 | 08:36 pm |
 | 16 | [Shift 2D Grid](./LeetCode/Easy/Shift%202D%20Grid) | [LeetCode](https://leetcode.com/problems/shift-2d-grid/) | Easy | 30 Dec 2026 | 11:47 pm |
+| 17 | [Minimum Time Visiting All Points](./LeetCode/Easy/Minimum%20Time%20Visiting%20All%20Points) | [LeetCode](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy | 31 Dec 2026 | 11:25 am |
